@@ -2,7 +2,7 @@
 
 I am a Full-Stack Developer specializing in the MERN stack with a strong foundation in data structures and algorithms. Beyond writing clean code, I thrive on presenting innovative ideas and building solutions that directly help customers and elevate their experience.
 
-📄 **[View My Resume](https://drive.google.com/file/d/1M2SAoNdkMEk8L_pbRRXQ7Mc1fSQXehKI/view?usp=sharing)**
+📄 **[View My Resume](https://drive.google.com/file/d/1ej8RIh5gFCEQjDejgYXWgmgq5uDq7TJ3/view?usp=drive_link)**
 
 ### 🔗 Connect & Profiles
 * **LeetCode:** [View Profile](https://leetcode.com/u/t_1818/)
@@ -29,4 +29,4 @@ I am a Full-Stack Developer specializing in the MERN stack with a strong foundat
 
 ### 🎓 Education & Certifications
 * **B.Tech in Computer Science and Engineering** | BIET Jhansi (Dec 2021 - Jun 2025)
-* **MERN Full Stack Development Course** | AccioJob - [View Certificate](https://drive.google.com/file/d/1ej8RIh5gFCEQjDejgYXWgmgq5uDq7TJ3/view)
+* **MERN Full Stack Development Course** | AccioJob - [View Certificate](https://drive.google.com/file/d/1PeDWX8FgH82GXIFs1kbyjrPJHtcCuqQ4/view?usp=drive_link)
