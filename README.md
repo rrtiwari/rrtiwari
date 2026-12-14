@@ -29,4 +29,4 @@ I am a Full-Stack Developer specializing in the MERN stack with a strong foundat
 
 ### 🎓 Education & Certifications
 * **B.Tech in Computer Science and Engineering** | BIET Jhansi (Dec 2021 - Jun 2025)
-* **MERN Full Stack Development Course** | AccioJob - [View Certificate](https://drive.google.com/file/d/1PeDWX8FgH82GXIFs1kbyjrPJHtcCuqQ4/view)
+* **MERN Full Stack Development Course** | AccioJob - [View Certificate](https://drive.google.com/file/d/1ej8RIh5gFCEQjDejgYXWgmgq5uDq7TJ3/view)
